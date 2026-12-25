@@ -1,0 +1,54 @@
+
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven build files
+**/target/
+
+# Generated Spring Boot files
+**/BOOT-INF/
+**/META-INF/
+
+# Deployment archives
+*.zip
+*.jar
+
+# Eclipse launch configurations
+*.launch
+
+# Local configuration files
+*-local.properties
+*-local.yml
+*-local.yaml
+
+# Eclipse generated files
+.factorypath
+**/.factorypath

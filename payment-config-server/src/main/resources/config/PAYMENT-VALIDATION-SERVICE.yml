@@ -1,0 +1,30 @@
+
+server:
+  port: 8081
+
+spring:
+  application:
+    name: PAYMENT-VALIDATION-SERVICE
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: ${REDIS_PASSWORD}
+      timeout: 3000ms
+
+payment:
+  processing:
+    createTransactionUrl: http://localhost:8084/v1/payment-transactions
+    getTransactionUrl: http://localhost:8084/v1/payment-transactions
+
+stripe:
+  provider:
+    createPaymentUrl: http://localhost:8083/v1/payments
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
